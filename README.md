@@ -141,7 +141,7 @@ While the source code is currently private, I'm open to:
 - Collaborations or product conversations
 - Exploring next steps for launching this as a standalone product
 
-Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/noam-cohen-9713832a5/) or by [email](mailto:noamfvi423@gmail.com) — I'd love to hear from you.
+Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/noam-cohen-9713832a5/) or by [email](https://mail.google.com/mail/?view=cm&fs=1&to=noamfvi423@gmail.com) — I'd love to hear from you.
 
 ---
 
